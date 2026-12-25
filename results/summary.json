@@ -1,0 +1,336 @@
+{
+ "n": 200,
+ "audio_minutes": 17.6,
+ "ref_words": 1498,
+ "mean_duration": 5.28,
+ "words_per_sec": 1.37,
+ "engines": {
+  "baseline": {
+   "name": "Базова лінія",
+   "wer": 105.21,
+   "cer": 80.34,
+   "S": 1232,
+   "D": 199,
+   "I": 145,
+   "exact": 0.0,
+   "ci": [
+    102.76,
+    107.85
+   ],
+   "folds": [
+    108.42,
+    101.71,
+    103.29,
+    105.06,
+    107.64
+   ]
+  },
+  "vosk": {
+   "name": "Vosk small-uk",
+   "wer": 19.76,
+   "cer": 7.12,
+   "S": 210,
+   "D": 73,
+   "I": 13,
+   "exact": 35.0,
+   "ci": [
+    16.93,
+    22.66
+   ],
+   "folds": [
+    20.88,
+    21.16,
+    17.76,
+    19.3,
+    19.79
+   ],
+   "loops": 0,
+   "wer_clean": 19.76,
+   "cer_clean": 7.12,
+   "lat_mean": 0.035,
+   "lat_med": 0.032,
+   "lat_p95": 0.061,
+   "rtf": 0.184,
+   "meta": {
+    "model": "vosk-model-small-uk-v3-small",
+    "load_time": 1.85,
+    "size_mb": 416,
+    "threads": 1,
+    "date": "2026-12-22",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cores": 12,
+    "os": "Windows",
+    "python": "3.15.3",
+    "peak_rss_mb": 763.3
+   },
+   "digits": 0
+  },
+  "whisper_base": {
+   "name": "Whisper base (локально)",
+   "wer": 56.14,
+   "cer": 16.75,
+   "S": 661,
+   "D": 81,
+   "I": 99,
+   "exact": 7.0,
+   "ci": [
+    51.96,
+    60.74
+   ],
+   "folds": [
+    57.24,
+    54.27,
+    56.58,
+    56.65,
+    55.9
+   ],
+   "loops": 1,
+   "wer_clean": 55.34,
+   "cer_clean": 16.19,
+   "lat_mean": 0.91,
+   "lat_med": 0.818,
+   "lat_p95": 1.511,
+   "rtf": 0.172,
+   "meta": {
+    "model": "whisper-base int8",
+    "load_time": 0.66,
+    "size_mb": 152,
+    "threads": 1,
+    "date": "2026-12-22",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cores": 12,
+    "os": "Windows",
+    "python": "3.15.3",
+    "peak_rss_mb": 470.5
+   },
+   "digits": 6
+  },
+  "whisper_turbo": {
+   "name": "Whisper turbo (локально)",
+   "wer": 28.84,
+   "cer": 17.34,
+   "S": 220,
+   "D": 33,
+   "I": 179,
+   "exact": 36.0,
+   "ci": [
+    21.13,
+    37.8
+   ],
+   "folds": [
+    19.19,
+    13.65,
+    44.08,
+    24.05,
+    43.4
+   ],
+   "loops": 7,
+   "wer_clean": 19.76,
+   "cer_clean": 8.37,
+   "lat_mean": 7.207,
+   "lat_med": 6.805,
+   "lat_p95": 9.725,
+   "rtf": 1.365,
+   "meta": {
+    "model": "whisper-turbo int8",
+    "load_time": 2.13,
+    "size_mb": 988,
+    "threads": 1,
+    "date": "2026-12-22",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cores": 12,
+    "os": "Windows",
+    "python": "3.15.3",
+    "peak_rss_mb": 1757.3
+   },
+   "digits": 0
+  },
+  "whisper_cloud": {
+   "name": "Whisper (хмара)",
+   "wer": 11.95,
+   "cer": 3.37,
+   "S": 149,
+   "D": 18,
+   "I": 12,
+   "exact": 52.5,
+   "ci": [
+    9.72,
+    14.4
+   ],
+   "folds": [
+    11.45,
+    10.24,
+    16.12,
+    10.13,
+    11.81
+   ],
+   "loops": 0,
+   "wer_clean": 11.95,
+   "cer_clean": 3.37,
+   "lat_mean": 0.369,
+   "lat_med": 0.339,
+   "lat_p95": 0.703,
+   "rtf": 0.07,
+   "meta": {
+    "model": "whisper-large-v3-turbo",
+    "provider": "groq",
+    "date": "2026-12-24",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cores": 12,
+    "os": "Windows",
+    "python": "3.15.3",
+    "peak_rss_mb": 53.9
+   },
+   "digits": 0
+  }
+ },
+ "diff": {
+  "whisper_base": {
+   "delta": -36.38,
+   "ci": [
+    -40.86,
+    -32.11
+   ],
+   "vosk_better": 163,
+   "other_better": 17
+  },
+  "whisper_turbo": {
+   "delta": -9.08,
+   "ci": [
+    -17.91,
+    -1.49
+   ],
+   "vosk_better": 72,
+   "other_better": 75
+  },
+  "whisper_cloud": {
+   "delta": 7.81,
+   "ci": [
+    4.58,
+    10.95
+   ],
+   "vosk_better": 39,
+   "other_better": 93
+  }
+ },
+ "order": [
+  "baseline",
+  "vosk",
+  "whisper_base",
+  "whisper_turbo",
+  "whisper_cloud"
+ ],
+ "diff_clean": {
+  "whisper_base": {
+   "delta": -35.58,
+   "ci": [
+    -39.51,
+    -31.6
+   ]
+  },
+  "whisper_turbo": {
+   "delta": 0.0,
+   "ci": [
+    -4.49,
+    4.09
+   ]
+  },
+  "whisper_cloud": {
+   "delta": 7.81,
+   "ci": [
+    4.58,
+    10.95
+   ]
+  }
+ },
+ "reference": {
+  "whisper_base": {
+   "wer": 55.74,
+   "cer": 16.61,
+   "lat_med": 1.075,
+   "loops": 1,
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz"
+  },
+  "whisper_turbo": {
+   "wer": 12.35,
+   "cer": 2.76,
+   "lat_med": 4.63,
+   "loops": 0,
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz"
+  }
+ },
+ "worst": [
+  {
+   "file": "681.wav",
+   "ref": "молодими",
+   "vosk": "молодим",
+   "whisper": "молодими"
+  },
+  {
+   "file": "2759.wav",
+   "ref": "антибуржуазний",
+   "vosk": "буржуазний",
+   "whisper": "антибуржуазний"
+  },
+  {
+   "file": "2833.wav",
+   "ref": "олимпський потрух взворушивсь",
+   "vosk": "голландський потроху зворушився",
+   "whisper": "олімський потрух зрушився"
+  },
+  {
+   "file": "2789.wav",
+   "ref": "але сіра посередність ненавидить героїв",
+   "vosk": "але щиро посередництво на один з героїв",
+   "whisper": "але сіра посередність ненавидить героїв"
+  },
+  {
+   "file": "1691.wav",
+   "ref": "дружба по суті відкриває нам справжній сенс життя",
+   "vosk": "бруно посаді життя",
+   "whisper": "дружба по сути відкриває нам справжність на життя"
+  }
+ ],
+ "top_subs": [
+  [
+   "й",
+   "і",
+   3
+  ],
+  [
+   "і",
+   "із",
+   2
+  ],
+  [
+   "в",
+   "у",
+   2
+  ],
+  [
+   "се",
+   "це",
+   2
+  ],
+  [
+   "і",
+   "літ",
+   1
+  ],
+  [
+   "анду",
+   "ганту",
+   1
+  ],
+  [
+   "від",
+   "під",
+   1
+  ],
+  [
+   "з",
+   "збоку",
+   1
+  ]
+ ]
+}

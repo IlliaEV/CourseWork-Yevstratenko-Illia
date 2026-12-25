@@ -1,0 +1,13 @@
+vosk==0.3.45
+sherpa-onnx
+numpy
+soundfile
+jiwer
+matplotlib
+python-docx
+requests
+psutil
+sounddevice
+pypdf
+pandas
+jupyterlab

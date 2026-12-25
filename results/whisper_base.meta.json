@@ -1,0 +1,12 @@
+{
+ "model": "whisper-base int8",
+ "load_time": 0.66,
+ "size_mb": 152,
+ "threads": 1,
+ "date": "2026-12-22",
+ "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+ "cores": 12,
+ "os": "Windows",
+ "python": "3.15.3",
+ "peak_rss_mb": 470.5
+}

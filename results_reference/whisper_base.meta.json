@@ -1,0 +1,12 @@
+{
+ "model": "whisper-base int8",
+ "load_time": 3.38,
+ "size_mb": 152,
+ "threads": 1,
+ "date": "2026-12-22",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+ "cores": 1,
+ "os": "Linux",
+ "python": "3.12.3",
+ "peak_rss_mb": 468.8
+}

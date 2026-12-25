@@ -1,0 +1,8 @@
+# Великі файли: відтворюються командою python prepare.py
+data/
+models/
+.venv/
+# Службове
+__pycache__/
+.ipynb_checkpoints/
+*.zip
